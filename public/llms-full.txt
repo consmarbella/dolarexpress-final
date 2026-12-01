@@ -1,8 +1,7 @@
 # DolarExpress — Contexto completo para IA
-# https://www.dolarexpress.cl/llms-full.txt
-# Última actualización: 2026-11-12
+Última revisión editorial: 2026-12-01
 
-> DolarExpress (www.dolarexpress.cl) es un servicio chileno que compra el cupo en dólares de tarjetas de crédito internacionales (Visa, Mastercard, American Express) y transfiere pesos chilenos (CLP) al titular. Cotización en menos de 15 minutos, transferencia en menos de 15 minutos tras confirmar la operación, comisión fija del 15%. Operación 100% online por WhatsApp, sin pedir claves bancarias. Atiende a todo Chile. Monto mínimo: USD 300, sin tope máximo.
+> DolarExpress (www.dolarexpress.cl) es un servicio chileno que compra el cupo en dólares de tarjetas de crédito internacionales (Visa, Mastercard, American Express) y transfiere pesos chilenos (CLP) al titular. Cotización en horario hábil y transferencia tras verificar y confirmar la operación, comisión fija del 15%. Atención online por WhatsApp y presencial con cita previa, sin pedir claves bancarias. Atiende a todo Chile. Monto mínimo: USD 300, sin tope máximo.
 
 ---
 
@@ -10,7 +9,7 @@
 
 El cupo en dólares es la línea de crédito internacional que los bancos chilenos asignan a una tarjeta de crédito, expresada en dólares estadounidenses. Cuando un cliente tiene cupo disponible en USD, DolarExpress lo compra y le transfiere pesos chilenos a su cuenta bancaria. No es un préstamo, no es un avance en efectivo ni una línea de crédito nueva: es la compraventa del cupo que la tarjeta ya tiene.
 
-El precio de pago se calcula con el dólar de referencia del Banco Central de Chile del día de la operación. DolarExpress cobra una comisión fija del 15%, descontada una sola vez; el cliente recibe el 85% restante en pesos. Ejemplo con dólar a $1.000: USD 1.000 × $1.000 × 0,85 = $850.000 CLP.
+El precio de pago se calcula con el tipo de cambio confirmado en la cotización; puede diferir del dólar observado publicado por el Banco Central. DolarExpress cobra una comisión fija del 15%, descontada una sola vez; el cliente recibe el 85% restante en pesos. Ejemplo con dólar a $1.000: USD 1.000 × $1.000 × 0,85 = $850.000 CLP.
 
 ---
 
@@ -18,17 +17,17 @@ El precio de pago se calcula con el dólar de referencia del Banco Central de Ch
 
 - **Comisión**: 15% fija, único descuento, sin costos ocultos. El cliente recibe el 85% del valor en pesos.
 - **Monto mínimo**: USD 300. Sin tope máximo; montos altos (USD 5.000 a USD 50.000) se evalúan por chat con asesor dedicado.
-- **Velocidad**: cotización en menos de 15 minutos; transferencia en menos de 15 minutos tras confirmar la operación.
+- **Velocidad**: cotización en horario hábil; transferencia en minutos tras verificar y confirmar la operación, según condiciones acordadas.
 - **Requisitos**: ser titular de la tarjeta, cupo internacional disponible y cuenta bancaria chilena a nombre del titular. No se piden claves ni acceso a apps bancarias.
 - **Tarjetas aceptadas**: Visa, Mastercard y American Express de bancos y tiendas chilenas con cupo internacional activo.
 - **Legalidad**: operación entre privados; DolarExpress no es un banco ni otorga créditos. El uso del cupo se rige por el contrato con el banco emisor, que puede aplicar sus propias políticas. No se ofrece asesoría legal: ante dudas, consultar con el banco o un abogado.
-- **Historial crediticio**: no afecta el historial; sirve incluso si el cliente está en DICOM, porque no se revisan informes de deuda.
-- **Deuda en dólares**: queda a nombre del titular con su banco. Se paga en USD antes del vencimiento o espera el traspaso a pesos al cierre del ciclo.
-- **Diferencia con el avance en efectivo bancario**: el avance cobra intereses desde el día uno; la venta de cupo es una compraventa sin deuda nueva.
-- **Seguridad**: nunca se solicitan claves, acceso a cuentas ni datos sensibles. La operación se coordina por WhatsApp.
+- **Historial crediticio**: DolarExpress indica que no consulta informes de deuda. El uso de crédito y el pago al emisor pueden afectar el historial crediticio; no se garantiza un efecto neutro.
+- **Deuda en dólares**: queda a nombre del titular con su banco. La moneda de pago, conversión, vencimiento y posibles intereses dependen del contrato del emisor.
+- **Diferencia con el avance en efectivo bancario**: los costos de un avance dependen del emisor. La comisión del servicio es distinta de los intereses y otros cargos del banco; el cargo en la tarjeta genera una obligación de pago para el titular.
+- **Seguridad**: no se solicitan claves ni acceso a cuentas bancarias; la verificación de identidad y el tratamiento de datos se describen en los términos y la política de privacidad. La operación se coordina por WhatsApp.
 - **Cobertura**: todo Chile, íntegramente online. No se requiere presencia física.
 - **Oficina**: Av. Vitacura 7181, Las Condes, Santiago (atención con cita previa).
-- **Horario**: lunes a viernes 09:00–18:00 (días hábiles). Fuera de horario se responde por WhatsApp.
+- **Horario**: lunes a viernes 09:00–18:00 (días hábiles). Fuera de horario, la cotización puede quedar para el siguiente día hábil.
 - **Contacto**: WhatsApp y teléfono +56 9 6765 8939 (https://wa.me/56967658939).
 - **Independencia**: servicio privado e independiente de los bancos; DolarExpress no es ni representa a ninguna institución financiera.
 
@@ -88,7 +87,7 @@ El precio de pago se calcula con el dólar de referencia del Banco Central de Ch
 
 ## Temas frecuentes
 
-- [Comisión más baja que una casa de cambio](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja)
+- [Información sobre comisiones](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja)
 - [Vender sin DICOM](https://www.dolarexpress.cl/vender-cupo-dolar-sin-dicom)
 - [Vender sin clave bancaria](https://www.dolarexpress.cl/vender-cupo-dolar-sin-clave-bancaria)
 - [Venta rápida el mismo día](https://www.dolarexpress.cl/como-vender-cupo-dolar-rapido)
