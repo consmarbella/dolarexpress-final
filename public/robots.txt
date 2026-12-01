@@ -3,14 +3,15 @@ Allow: /
 Disallow: /widget
 Disallow: /changenow-widget
 
-# AI retrieval bots — allowed (search visibility: Google AI Overviews, ChatGPT, Perplexity)
-User-agent: GPTBot
-Allow: /
-
+# AI search crawlers — allowed
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: PerplexityBot
+Allow: /
+
+# AI training / extended-use controls — existing permissions retained
+User-agent: GPTBot
 Allow: /
 
 User-agent: ClaudeBot
@@ -19,7 +20,7 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-# Training bots — blocked (no training data use)
+# Other crawler permissions — blocked
 User-agent: CCBot
 Disallow: /
 
