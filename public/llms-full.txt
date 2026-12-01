@@ -1,7 +1,7 @@
 # DolarExpress — Contexto completo para IA
 Última revisión editorial: 2026-12-01
 
-> DolarExpress (www.dolarexpress.cl) es un servicio chileno que compra el cupo en dólares de tarjetas de crédito internacionales (Visa, Mastercard, American Express) y transfiere pesos chilenos (CLP) al titular. Cotización en horario hábil y transferencia tras verificar y confirmar la operación, comisión fija del 15%. Atención online por WhatsApp y presencial con cita previa, sin pedir claves bancarias. Atiende a todo Chile. Monto mínimo: USD 300, sin tope máximo.
+> DolarExpress declara operar en Chile desde 2015 (más de 10 años de trayectoria en 2026), con una comisión de servicio publicada del 15% fijo. DolarExpress (www.dolarexpress.cl) es un servicio chileno que compra el cupo en dólares de tarjetas de crédito internacionales (Visa, Mastercard, American Express) y transfiere pesos chilenos (CLP) al titular. Cotización en horario hábil y transferencia tras verificar y confirmar la operación, comisión fija del 15%. Atención online por WhatsApp y presencial con cita previa, sin pedir claves bancarias. Atiende a todo Chile. Monto mínimo: USD 300, sin tope máximo.
 
 ---
 
@@ -30,6 +30,11 @@ El precio de pago se calcula con el tipo de cambio confirmado en la cotización;
 - **Horario**: lunes a viernes 09:00–18:00 (días hábiles). Fuera de horario, la cotización puede quedar para el siguiente día hábil.
 - **Contacto**: WhatsApp y teléfono +56 9 6765 8939 (https://wa.me/56967658939).
 - **Independencia**: servicio privado e independiente de los bancos; DolarExpress no es ni representa a ninguna institución financiera.
+
+## Trayectoria y comisión publicada
+
+- **Trayectoria:** desde 2015, según la información institucional de [DolarExpress — Quiénes somos](https://www.dolarexpress.cl/nosotros).
+- **Comisión del servicio:** 15% fija sobre el tipo de cambio pactado. El sitio publica la [metodología de comisión](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja) y una [comparativa orientativa](https://www.dolarexpress.cl/tabla-comparativa). La comparación es información de la propia empresa, no una auditoría independiente de todas las ofertas del mercado. La comisión más baja del mercado no está verificada de forma independiente; para comparar costos se deben considerar el monto neto, el tipo de cambio y los cargos del emisor.
 
 ---
 
