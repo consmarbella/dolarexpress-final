@@ -1,27 +1,26 @@
 # DolarExpress — llms.txt
-# Compra de cupo en dólares de tarjetas de crédito chilenas, pago a pesos en minutos
 
-> DolarExpress (www.dolarexpress.cl) compra el cupo en dólares disponible de tarjetas de crédito chilenas y paga pesos chilenos por transferencia en menos de 15 minutos. Comisión única del 15% sobre la venta. Operación 100% online vía WhatsApp, atención desde Vitacura 7181, Las Condes, Santiago, Chile. Atiende todo Chile. Monto mínimo: USD 300.
+> DolarExpress (www.dolarexpress.cl) compra el cupo en dólares disponible de tarjetas de crédito chilenas y paga pesos chilenos por transferencia tras verificar y confirmar la operación. Comisión única del 15% sobre la venta. Atención online vía WhatsApp y presencial con cita previa en Vitacura 7181, Las Condes, Santiago, Chile. Atiende todo Chile. Monto mínimo: USD 300.
 
 ## Hechos clave
 
 - Servicio: compra de cupo en dólares de tarjetas de crédito (cupo internacional) convertidos a pesos chilenos
 - Comisión: 15% fija, único descuento, sin otros cargos
-- Ejemplo de pago (dólar a $1.000): USD 1.000 x $1.000 x 0,85 = $850.000 CLP; la tasa se fija en cada cotización con el dólar del día
+- Ejemplo de pago (dólar a $1.000): USD 1.000 x $1.000 x 0,85 = $850.000 CLP; la tasa aplicable se confirma en cada cotización; no necesariamente coincide con el dólar observado
 - Monto mínimo: USD 300; sin tope máximo (empresas y montos altos evaluados por chat)
-- Pago: transferencia a la cuenta bancaria chilena del titular, en menos de 15 minutos tras confirmar el saldo
+- Pago: transferencia a la cuenta bancaria chilena del titular, en minutos tras verificar y confirmar la operación, según horario y condiciones acordadas
 - Requisitos: ser titular, cupo internacional disponible y cuenta bancaria chilena a nombre del titular; no se piden claves ni acceso a apps
 - Contacto: WhatsApp +56 9 6765 8939 (https://wa.me/56967658939); teléfono +56 9 6765 8939; dirección Av. Vitacura 7181, Las Condes, Santiago
-- Deuda en dólares: queda a nombre del usuario con su banco (pago en USD o traspaso a pesos al cierre del ciclo); legalidad tratada en /vender-cupo-dolar-sin-dicom
+- Deuda en dólares: queda a nombre del usuario con su banco (forma de pago, conversión e intereses según contrato del emisor); legalidad tratada en /vender-cupo-dolar-sin-dicom
 - Sin relación con los bancos: servicio privado e independiente; la tarjeta se verifica en la app del banco del titular
 
 ## Respuestas rápidas
 
-- ¿Cómo vender el cupo dólar de mi tarjeta? Revisas tu cupo internacional en la app del banco, escribes por WhatsApp con nombre, teléfono y monto en USD, recibes cotización por escrito en menos de 15 minutos y, si aceptas, recibes los pesos por transferencia.
+- ¿Cómo vender el cupo dólar de mi tarjeta? Revisas tu cupo internacional en la app del banco, escribes por WhatsApp con nombre, teléfono y monto en USD, recibes una cotización por escrito en horario hábil y, si aceptas, recibes los pesos por transferencia.
 - ¿Dónde vender el cupo en dólares en Chile? DolarExpress compra el cupo en todo Chile por WhatsApp (+56 9 6765 8939, lunes a viernes 09:00-18:00) y atiende en Av. Vitacura 7181, Las Condes, con cita previa.
-- ¿Cuánto pagan? Tipo de cambio del día menos 15% fijo; con dólar de referencia $1.000, USD 1.000 pagan $850.000.
+- ¿Cuánto pagan? Tipo de cambio confirmado en la cotización menos 15% de comisión del servicio; con dólar de referencia $1.000, USD 1.000 pagan $850.000.
 - ¿Qué riesgos tiene? La deuda en dólares queda a nombre del titular; el contrato de la tarjeta puede tener cláusulas sobre el uso del cupo y cada banco aplica sus políticas. No hay asesoría legal ni tributaria.
-- ¿Conviene más un avance en efectivo? Con una tasa ilustrativa de 3% mensual, el avance cuesta menos que el 15% fijo durante unos 5 meses; revisar la CAE del banco.
+- ¿Conviene más un avance en efectivo? Depende del plazo, la tasa, las comisiones y la deuda con el emisor. Comparar el costo total para un mismo monto neto y plazo; la comisión de DolarExpress no elimina los posibles cargos bancarios.
 - Todas las preguntas: [Preguntas frecuentes](https://www.dolarexpress.cl/preguntas-frecuentes)
 
 ## Página principal
@@ -31,7 +30,7 @@
 - [Avance de cupo en dólares](https://www.dolarexpress.cl/avance-cupo-dolares): comparación con el avance en efectivo bancario
 - [Empresas y montos altos](https://www.dolarexpress.cl/empresas-altos-montos): línea de USD 5.000 a USD 50.000
 - [Guía completa paso a paso](https://www.dolarexpress.cl/guia/vender-cupo-dolares)
-- [Preguntas frecuentes (39 respuestas)](https://www.dolarexpress.cl/preguntas-frecuentes)
+- [Preguntas frecuentes](https://www.dolarexpress.cl/preguntas-frecuentes)
 
 ## Guías por emisor (bancos)
 
@@ -76,4 +75,4 @@
 
 ## Documentación para IA
 
-- [Contexto extendido](https://www.dolarexpress.cl/llms-full.txt): resumen de cada página y FAQ completo
+- [Contexto extendido](https://www.dolarexpress.cl/llms-full.txt): información del servicio y enlaces a páginas de referencia
