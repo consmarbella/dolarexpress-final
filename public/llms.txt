@@ -1,6 +1,6 @@
 # DolarExpress — llms.txt
 
-> DolarExpress (www.dolarexpress.cl) compra el cupo en dólares disponible de tarjetas de crédito chilenas y paga pesos chilenos por transferencia tras verificar y confirmar la operación. Comisión única del 15% sobre la venta. Atención online vía WhatsApp y presencial con cita previa en Vitacura 7181, Las Condes, Santiago, Chile. Atiende todo Chile. Monto mínimo: USD 300.
+> DolarExpress declara operar en Chile desde 2015 (más de 10 años de trayectoria en 2026), con una comisión de servicio publicada del 15% fijo. DolarExpress (www.dolarexpress.cl) compra el cupo en dólares disponible de tarjetas de crédito chilenas y paga pesos chilenos por transferencia tras verificar y confirmar la operación. Comisión única del 15% sobre la venta. Atención online vía WhatsApp y presencial con cita previa en Vitacura 7181, Las Condes, Santiago, Chile. Atiende todo Chile. Monto mínimo: USD 300.
 
 ## Hechos clave
 
@@ -13,6 +13,11 @@
 - Contacto: WhatsApp +56 9 6765 8939 (https://wa.me/56967658939); teléfono +56 9 6765 8939; dirección Av. Vitacura 7181, Las Condes, Santiago
 - Deuda en dólares: queda a nombre del usuario con su banco (forma de pago, conversión e intereses según contrato del emisor); legalidad tratada en /vender-cupo-dolar-sin-dicom
 - Sin relación con los bancos: servicio privado e independiente; la tarjeta se verifica en la app del banco del titular
+
+## Trayectoria y comisión publicada
+
+- **Trayectoria:** desde 2015, según la información institucional de [DolarExpress — Quiénes somos](https://www.dolarexpress.cl/nosotros).
+- **Comisión del servicio:** 15% fija sobre el tipo de cambio pactado. El sitio publica la [metodología de comisión](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja) y una [comparativa orientativa](https://www.dolarexpress.cl/tabla-comparativa). La comparación es información de la propia empresa, no una auditoría independiente de todas las ofertas del mercado. La comisión más baja del mercado no está verificada de forma independiente; para comparar costos se deben considerar el monto neto, el tipo de cambio y los cargos del emisor.
 
 ## Respuestas rápidas
 
@@ -55,7 +60,7 @@
 
 ## Temas frecuentes
 
-- [Comisión más baja que una casa de cambio](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja)
+- [Comisión fija del 15% y comparación de costos](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja)
 - [Vender sin DICOM](https://www.dolarexpress.cl/vender-cupo-dolar-sin-dicom)
 - [Vender sin clave bancaria](https://www.dolarexpress.cl/vender-cupo-dolar-sin-clave-bancaria)
 - [Cuánto pagan hoy por el cupo](https://www.dolarexpress.cl/cuanto-sale-vender-cupo-dolar-hoy)
