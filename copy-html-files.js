@@ -62,23 +62,37 @@ console.log('Copiando archivos de public a dist...');
 const result = copyFilesRecursive(publicDir, distDir);
 console.log(`✅ Copiados ${result.files} archivos y ${result.folders} carpetas`);
 console.log('✅ Las paginas HTML se serviran directamente (SPA ignorada para esas rutas)');
-// Fail deployment if any page references the common stylesheet but it is absent.
+// Embed the shared theme in every generated inner-page HTML, including clean URL copies.
+// This keeps the source stylesheet centralized and eliminates browser cache/asset routing failures.
 const themeName = 'estilo-dolarexpress.css';
 const themeSrc = path.join(publicDir, themeName);
 const themeOut = path.join(distDir, themeName);
-if (fs.existsSync(themeSrc)) {
-  if (!fs.existsSync(themeOut) || !fs.readFileSync(themeSrc).equals(fs.readFileSync(themeOut))) {
-    throw new Error('Missing or mismatched shared stylesheet in dist: ' + themeName);
-  }
-  let themedPages = 0;
-  function checkThemedPages(dir) {
-    for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
-      const full = path.join(dir, item.name);
-      if (item.isDirectory()) checkThemedPages(full);
-      else if (item.name.endsWith('.html') && fs.readFileSync(full, 'utf8').includes('href="/' + themeName + '"')) themedPages++;
+const theme = fs.readFileSync(themeSrc, 'utf8');
+if (!fs.existsSync(themeOut) || !fs.readFileSync(themeOut).equals(fs.readFileSync(themeSrc))) {
+  throw new Error('Shared stylesheet missing from build output');
+}
+if (/<\/style/i.test(theme)) throw new Error('Unsafe shared stylesheet content');
+const themeLink = '<link rel="stylesheet" href="/estilo-dolarexpress.css">';
+const embeddedTheme = '<style id="dolarexpress-shared-theme">\n' + theme + '\n</style>';
+let themedPages = 0;
+function embedTheme(dir) {
+  for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, item.name);
+    if (item.isDirectory()) embedTheme(full);
+    else if (item.name.endsWith('.html')) {
+      const html = fs.readFileSync(full, 'utf8');
+      if (html.includes(themeLink)) {
+        const updated = html.replace(themeLink, () => embeddedTheme);
+        fs.writeFileSync(full, updated, 'utf8');
+        themedPages++;
+      }
     }
   }
-  checkThemedPages(distDir);
-  if (!themedPages) throw new Error('No published HTML references the shared stylesheet');
-  console.log('Verified shared stylesheet and ' + themedPages + ' generated HTML files');
 }
+embedTheme(distDir);
+if (themedPages < 68) throw new Error('Expected at least 68 themed HTML copies, got ' + themedPages);
+for (const file of ['vender-cupo-dolar.html','vender-cupo-dolar/index.html']) {
+  const html = fs.readFileSync(path.join(distDir,file), 'utf8');
+  if (!html.includes(embeddedTheme) || html.includes(themeLink)) throw new Error('Theme validation failed: ' + file);
+}
+console.log('Verified embedded yellow/black theme in ' + themedPages + ' generated HTML files');
