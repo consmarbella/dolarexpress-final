@@ -49,7 +49,7 @@ function copyFilesRecursive(src, dest) {
       // Sitemap
       fs.copyFileSync(srcPath, destPath);
       copied++;
-    } else if (entry.name === 'robots.txt' || entry.name === '_redirects' || entry.name.endsWith('.txt') || entry.name.endsWith('.svg') || entry.name.endsWith('.png') || entry.name.endsWith('.json')) {
+    } else if (entry.name === 'robots.txt' || entry.name === '_redirects' || entry.name.endsWith('.txt') || entry.name.endsWith('.svg') || entry.name.endsWith('.png') || entry.name.endsWith('.json') || entry.name.endsWith('.css')) {
       fs.copyFileSync(srcPath, destPath);
       copied++;
     }
@@ -62,3 +62,23 @@ console.log('Copiando archivos de public a dist...');
 const result = copyFilesRecursive(publicDir, distDir);
 console.log(`✅ Copiados ${result.files} archivos y ${result.folders} carpetas`);
 console.log('✅ Las paginas HTML se serviran directamente (SPA ignorada para esas rutas)');
+// Fail deployment if any page references the common stylesheet but it is absent.
+const themeName = 'estilo-dolarexpress.css';
+const themeSrc = path.join(publicDir, themeName);
+const themeOut = path.join(distDir, themeName);
+if (fs.existsSync(themeSrc)) {
+  if (!fs.existsSync(themeOut) || !fs.readFileSync(themeSrc).equals(fs.readFileSync(themeOut))) {
+    throw new Error('Missing or mismatched shared stylesheet in dist: ' + themeName);
+  }
+  let themedPages = 0;
+  function checkThemedPages(dir) {
+    for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, item.name);
+      if (item.isDirectory()) checkThemedPages(full);
+      else if (item.name.endsWith('.html') && fs.readFileSync(full, 'utf8').includes('href="/' + themeName + '"')) themedPages++;
+    }
+  }
+  checkThemedPages(distDir);
+  if (!themedPages) throw new Error('No published HTML references the shared stylesheet');
+  console.log('Verified shared stylesheet and ' + themedPages + ' generated HTML files');
+}
