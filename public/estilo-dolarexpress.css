@@ -26,3 +26,7 @@ footer,.footer{background:#f3f3f3;border-top:1px solid #ddd;color:#444;padding:2
 @media(max-width:800px){body>header{position:static}main{grid-template-columns:minmax(0,1fr);padding:20px 16px 48px}.side-card{position:static}.container{padding:24px 16px 48px}.card{padding:22px 18px}.card .card{padding:18px}}
 @media(max-width:600px){header .nav,.nav-wrap .nav{padding:12px 14px;gap:8px}.logo{font-size:23px;letter-spacing:-1.4px}.logo-mark,.logo-icon{width:28px;height:28px;flex-basis:28px}.logo-mark svg,.logo-icon svg{width:28px;height:28px}.logo-sub{font-size:9px}.nav .btn-wa{font-size:12px;padding:9px 11px}.card h1{font-size:32px}.metric-item{flex:1;min-width:120px}.metrics{gap:8px}.grid-2,.grid-3{grid-template-columns:1fr}table{font-size:12px;overflow-wrap:anywhere}th,td{padding:7px!important}.cta-row>*{max-width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Production polish: clear navigation and overflow on narrow screens. */
+header .logo,header .logo:hover{color:#111;text-decoration:none;text-transform:none}
+header .nav .btn-wa{flex-shrink:0}
+@media(max-width:380px){header .nav .logo{font-size:20px;letter-spacing:-1px}header .nav .btn-wa{max-width:120px;padding:8px;font-size:11px}.logo-mark,.logo-icon{flex-basis:24px;width:24px;height:24px}}
