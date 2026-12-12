@@ -244,6 +244,41 @@ body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;li
 @media(max-width:600px){.nav{padding:12px 16px;gap:10px}.logo{font-size:18px}.logo small{font-size:10px}.logo-icon{width:36px;height:36px}.nav-links>a:not(.btn-wa){display:none}.nav-links .btn-wa{padding:10px 13px}.hero{padding:32px 16px}.hero h1{font-size:38px}.hero-sub{font-size:16px}.hero-stat{min-width:90px;padding:10px}.hero-stat-val{font-size:16px}.hero-stat-sub{font-size:10px}.hero-stat-label{font-size:9px}.hero-cta .btn-wa,.hero-cta .btn-phone{padding:12px 14px;font-size:14px}.calc-card{padding:22px 18px}.calc-result-val{font-size:35px}.section{padding:42px 16px}.steps-grid,.trust-grid,.cards-grid{grid-template-columns:1fr}.stat-item .stat-val{font-size:21px}.stat-item .stat-label{font-size:12px}.wa-fab{bottom:14px;right:14px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
+
+/* Brand refresh: yellow, black, white */
+:root{--brand-yellow:#ffff00;--gold:#111;--gold-light:#333;--bg:#fff;--card:#fff;--card-border:#e1e1e1;--text:#111;--muted:#555;--green:#111;--green-dark:#333}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
+.nav-wrap{background:#ffff00;border-bottom:1px solid #dedb00;backdrop-filter:none}
+.nav{padding:13px 24px}.nav-links a{color:#111}
+.logo{font-family:"Arial Black",Arial,Helvetica,sans-serif;font-size:30px;font-weight:900;letter-spacing:-1.8px;line-height:1;gap:7px;color:#111}
+.logo:hover{color:#111}.logo>span:last-child{text-transform:lowercase}
+.logo small{font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:400;letter-spacing:0;text-transform:none;color:#222;margin-top:4px}
+.logo-icon{width:35px;height:35px;flex:0 0 35px;border-radius:0;background:none;color:#111;box-shadow:none;font-size:0;display:flex;align-items:center;justify-content:center}
+.logo-icon svg{width:35px;height:35px;display:block}
+.hero{background:#ffff00;border-bottom:1px solid #e3e300}
+.hero h1{font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:-.05em;color:#111}
+.hero h1 .hl,.hero-eyebrow{color:#111}.hero-eyebrow::before{background:#111}
+.hero-sub,.hero-trust{color:#333}.hero-stat{background:#fff;border:1px solid #e7e700}
+#dolar-ticker{background:#fff!important;border-color:#e3e300!important;color:#111}
+.btn-wa,.calc-btn{background:#111;color:#fff;border-radius:5px;box-shadow:none}
+.btn-wa:hover,.calc-btn:hover{background:#333;color:#fff;box-shadow:none}
+.btn-phone{background:transparent;border:1px solid #111;border-radius:5px;color:#111}
+.calc-card{background:#fff;border:1px solid #ddd;border-radius:10px;box-shadow:0 8px 30px #0002}
+.calc-input{background:#f5f5f5;border-color:#d4d4d4;color:#111}
+.calc-slider::-webkit-slider-thumb{background:#111;box-shadow:none}
+.calc-result{background:#ffffb6;border:1px solid #efef00;border-radius:6px}.calc-result-val{color:#111}
+.stats-bar{background:#fff;border-color:#ddd}.stat-item .stat-val{color:#111}
+.section-label,.bank-card h3,.trust-icon svg,.office-detail svg,.footer-col h4{color:#111}
+.step-num,.trust-icon,.test-avatar{background:#ffff00;color:#111;border-radius:5px;box-shadow:none}
+.section-header h2{font-weight:800;letter-spacing:-.035em}
+.step-card,.trust-card,.bank-card,.faq-item,.city-card,.test-card,.office-card,.office-map{background:#fff;border-color:#ddd;border-radius:8px}
+.cta-banner{background:#ffff00;border-color:#e3e300}
+.footer,footer{background:#f3f3f3;color:#111;border-color:#ddd}
+.footer a,footer a{color:#111}
+.wa-fab{background:#111;box-shadow:0 5px 18px #0003}
+:focus-visible{outline:3px solid #111;outline-offset:3px}
+@media(max-width:600px){.nav{padding:12px 16px}.logo{font-size:23px;letter-spacing:-1.4px}.logo-icon{width:28px;height:28px;flex-basis:28px}.logo-icon svg{width:28px;height:28px}.logo small{font-size:9px}.hero h1{font-size:38px}.calc-card{padding:22px 18px}}
+
 </style>
 </head>
 <body>
@@ -252,7 +287,7 @@ body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;li
 <nav class="nav-wrap">
   <div class="nav">
     <a href="/" class="logo">
-      <span class="logo-icon">$</span>
+      <span class="logo-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 29L13 11H23C31 11 33 17 30 23C27 28 22 29 17 29H7Z" fill="#111"/><path d="M17 15L13 25H19C22 25 25 23 26 20C27 17 25 15 22 15H17Z" fill="#ffff00"/><path d="M28 8L37 8L34 16L28 8Z" fill="#111"/></svg></span>
       <span>DolarExpress<small>Compra de cupo en dólares</small></span>
     </a>
     <div class="nav-links">
@@ -602,7 +637,7 @@ function updateCalc(){
   document.getElementById('calc-clp').textContent='$'+clp.toLocaleString('es-CL');
   var pct=(usd/10000)*100;
   if(pct>100)pct=100;
-  document.getElementById('calc-slider').style.background='linear-gradient(to right,#146c55 '+pct+'%,rgba(148,163,184,0.2) '+pct+'%)';
+  document.getElementById('calc-slider').style.background='linear-gradient(to right,#111111 '+pct+'%,rgba(148,163,184,0.2) '+pct+'%)';
   var btn=document.getElementById('calc-btn');
   btn.href='https://wa.me/56967658939?text=Hola%20DolarExpress%2C%20quiero%20cotizar%20USD%20'+usd;
 }
