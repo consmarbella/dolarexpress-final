@@ -112,20 +112,20 @@ footer{border-top:1px solid rgba(31,41,55,0.9);background:linear-gradient(to bot
     <div class="card-inner">
       <div class="eyebrow"><span class="eyebrow-line"></span>CUÁNTO PAGAN</div>
       <h1>Cuánto pagan por cupo en dólares: fórmula y tabla</h1>
-      <p class="lead">Sin rangos ni letra chica: monto en dólares por tipo de cambio, menos 15% de comisión. El resultado es referencial hasta confirmar el tipo de cambio.</p>
-      <p style="font-size:14px;line-height:1.75;color:var(--muted);margin:0 0 14px;">La pregunta se responde con una fórmula, no con un rango: monto en dólares × tipo de cambio de compra del día − 15% de comisión. Todo lo demás son supuestos. Acá está el cálculo completo, la tabla por monto y las tres variables que mueven el resultado.</p>
+      <p class="lead">Sin rangos ni letra chica: monto en dólares por tipo de cambio, menos 10% de comisión. El resultado es referencial hasta confirmar el tipo de cambio.</p>
+      <p style="font-size:14px;line-height:1.75;color:var(--muted);margin:0 0 14px;">La pregunta se responde con una fórmula, no con un rango: monto en dólares × tipo de cambio de compra del día − 10% de comisión. Todo lo demás son supuestos. Acá está el cálculo completo, la tabla por monto y las tres variables que mueven el resultado.</p>
       <h2 style="font-size:17px;margin:26px 0 10px;">La fórmula exacta</h2>
-      <p style="font-size:14px;line-height:1.75;color:var(--muted);margin:0 0 14px;"><strong style="color:var(--text);">Recibes = (USD × tipo de cambio) × 0,85</strong>. El 0,85 es el 85% que te queda después de la comisión fija del 15%. No hay cargos de inscripción, ni costo por transferencia, ni descuentos por “gestión”. Si el resultado no coincide con lo que te ofrecen en otro lado, revisa cuántos descuentos te están sumando.</p>
+      <p style="font-size:14px;line-height:1.75;color:var(--muted);margin:0 0 14px;"><strong style="color:var(--text);">Recibes = (USD × tipo de cambio) × 0,90</strong>. El 0,90 es el 90% que te queda después de la comisión fija del 10%. No hay cargos de inscripción, ni costo por transferencia, ni descuentos por “gestión”. Si el resultado no coincide con lo que te ofrecen en otro lado, revisa cuántos descuentos te están sumando.</p>
       <h2 style="font-size:17px;margin:26px 0 10px;">Tabla por monto (referencia $1.000 por dólar)</h2>
-      <table class="tbl"><thead><tr><th>Cupo en USD</th><th>Valor bruto en CLP</th><th>Comisión 15%</th><th>Recibes</th></tr></thead><tbody><tr><td>USD 300</td><td>$300.000</td><td>$45.000</td><td><strong>$255.000</strong></td></tr><tr><td>USD 500</td><td>$500.000</td><td>$75.000</td><td><strong>$425.000</strong></td></tr><tr><td>USD 1.000</td><td>$1.000.000</td><td>$150.000</td><td><strong>$850.000</strong></td></tr><tr><td>USD 2.000</td><td>$2.000.000</td><td>$300.000</td><td><strong>$1.700.000</strong></td></tr><tr><td>USD 5.000</td><td>$5.000.000</td><td>$750.000</td><td><strong>$4.250.000</strong></td></tr></tbody></table><p class="note">DolarExpress no financia la operación: la comisión del 15% se descuenta una sola vez y la operación se cierra el mismo día.</p>
+      <table class="tbl"><thead><tr><th>Cupo en USD</th><th>Valor bruto en CLP</th><th>Comisión 10%</th><th>Recibes</th></tr></thead><tbody><tr><td>USD 300</td><td>$300.000</td><td>$30.000</td><td><strong>$270.000</strong></td></tr><tr><td>USD 500</td><td>$500.000</td><td>$50.000</td><td><strong>$450.000</strong></td></tr><tr><td>USD 1.000</td><td>$1.000.000</td><td>$100.000</td><td><strong>$900.000</strong></td></tr><tr><td>USD 2.000</td><td>$2.000.000</td><td>$200.000</td><td><strong>$1.800.000</strong></td></tr><tr><td>USD 5.000</td><td>$5.000.000</td><td>$500.000</td><td><strong>$4.500.000</strong></td></tr></tbody></table><p class="note">DolarExpress no financia la operación: la comisión del 10% se descuenta una sola vez y el plazo de transferencia depende del monto.</p>
       <div class="note">La tasa de $1.000 es una referencia de ejemplo para que veas la mecánica. La tasa real se fija el día de la operación y te la informamos por escrito antes de confirmar.</div>
       <h2 style="font-size:17px;margin:26px 0 10px;">Calculadora rápida</h2>
       <div class="note" style="border-left-color:#d4af37;">
         <label for="cupo-usd" style="color:var(--text);font-weight:600;">Monto en dólares</label><br>
         <input id="cupo-usd" type="number" min="300" step="50" value="1000" inputmode="numeric"
                style="margin:8px 0;width:100%;max-width:240px;padding:9px 11px;border-radius:10px;border:1px solid rgba(148,163,184,0.4);background:#0b1220;color:var(--text);font-size:15px;">
-        <div style="margin-top:6px;font-size:12px;">Tasa referencial: <strong style="color:var(--text);">$1.000</strong> por dólar · comisión 15%</div>
-        <div id="resultado" style="margin-top:8px;font-size:20px;font-weight:700;color:var(--accent);">$850.000 CLP</div>
+        <div style="margin-top:6px;font-size:12px;">Tasa referencial: <strong style="color:var(--text);">$1.000</strong> por dólar · comisión 10%</div>
+        <div id="resultado" style="margin-top:8px;font-size:20px;font-weight:700;color:var(--accent);">$900.000 CLP</div>
         <div style="font-size:11px;margin-top:4px;">Resultado referencial. La tasa definitiva se cotiza por WhatsApp el día de la operación.</div>
       </div>
       <h2 style="font-size:17px;margin:26px 0 10px;">Las tres variables que mueven tu resultado</h2>
@@ -137,7 +137,7 @@ footer{border-top:1px solid rgba(31,41,55,0.9);background:linear-gradient(to bot
         <a href="https://wa.me/56967658939?text=Hola%20DolarExpress%2C%20quiero%20saber%20cu%C3%A1nto%20recibo%20por%20mi%20cupo%20en%20d%C3%B3lares" class="btn-wa">Cotizar mi cupo por WhatsApp</a>
         <a href="/tabla-comparativa" class="btn-outline">Comparar costos y comisiones</a>
       </div>
-      <div class="cta-note">Cotización gratis y sin compromiso · Comisión 15% fija · Desde USD 300 · Pago en minutos</div>
+      <div class="cta-note">Cotización gratis y sin compromiso · Comisión 10% fija · Desde USD 300 · Pago según el monto</div>
 
       <div class="related">
         <div class="related-title">Sigue leyendo</div>
@@ -149,7 +149,7 @@ footer{border-top:1px solid rgba(31,41,55,0.9);background:linear-gradient(to bot
   <aside class="side-card">
     <h2 class="side-title">Tu número exacto, hoy</h2>
     <p class="side-sub">Dinos el monto y te enviamos la tasa y el total en menos de 15 minutos.</p>
-    <ul class="side-list"><li><span class="side-dot"></span>Fórmula pública: 15% fijo</li>
+    <ul class="side-list"><li><span class="side-dot"></span>Fórmula pública: 10% fijo</li>
 <li><span class="side-dot"></span>Sin cargos por transferencia</li>
 <li><span class="side-dot"></span>Desde USD 300</li>
 <li><span class="side-dot"></span>Tasa congelada al aceptar</li>
@@ -160,6 +160,7 @@ footer{border-top:1px solid rgba(31,41,55,0.9);background:linear-gradient(to bot
 </main>
 
 <p style="max-width:900px;margin:18px auto 0;padding:0 24px;font-size:14px;opacity:.8;line-height:1.7;">El monto que te damos está respaldado por operaciones reales: revisa <a href="/testimonios">los casos publicados con comprobante</a>.</p>
+<p style="max-width:900px;margin:20px auto;padding:0 18px;line-height:1.6">Una vez confirmado el pago, transferimos en minutos hasta USD 1.000 y en 1 a 3 días hábiles para montos superiores.</p>
 <footer>
   <div class="footer-inner">
     <span>© 2026 DolarExpress · Servicio financiero privado · Operación entre privados</span>

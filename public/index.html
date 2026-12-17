@@ -313,9 +313,9 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
   <div class="hero-inner">
     <div class="hero-text">
       <div class="hero-eyebrow"><span></span> Respuesta en menos de 15 minutos</div>
-      <div style="font-size:11px;color:var(--muted);margin-bottom:12px;">Última actualización: Noviembre 2026</div>
+      <div style="font-size:11px;color:var(--muted);margin-bottom:12px;">Última actualización: Diciembre 2026</div>
       <h1>Cambio de <span class="hl">cupo en dólares</span> en Chile</h1>
-      <p class="hero-sub">Comisión fija del 15%. Desde USD 300. Operando desde 2015. Atención en todo Chile.</p>
+      <p class="hero-sub">Comisión fija del 10%. Desde USD 300. Operando desde 2015. Atención en todo Chile.</p>
       <div id="dolar-ticker" style="display:inline-flex;align-items:center;gap:6px;margin:0 0 18px;padding:6px 12px;border-radius:999px;border:1px solid rgba(212,175,55,0.35);background:rgba(212,175,55,0.08);font-size:12px;color:var(--text);">Dólar de referencia: <strong id="dolar-val">$1.000</strong>&nbsp;<span style="color:var(--muted)">· Cotización exacta por WhatsApp</span></div>
       <div class="hero-stats">
         <div class="hero-stat">
@@ -325,7 +325,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
         </div>
         <div class="hero-stat">
           <div class="hero-stat-label">Transferencia</div>
-          <div class="hero-stat-val">Minutos</div>
+          <div class="hero-stat-val">Según monto</div>
           <div class="hero-stat-sub">a tu cuenta</div>
         </div>
         <div class="hero-stat">
@@ -354,7 +354,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
     <!-- CALCULATOR -->
     <div class="calc-card">
       <div class="calc-title">Cotiza en 15 minutos</div>
-      <div class="calc-sub">Recibe cotización por WhatsApp y obtén tus pesos hoy</div>
+      <div class="calc-sub">Recibe cotización por WhatsApp y revisa el plazo según el monto</div>
       <div class="calc-field">
         <label>Monto en dólares (USD)</label>
         <div class="calc-input-wrap">
@@ -365,14 +365,14 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
       </div>
       <div class="calc-result">
         <div class="calc-result-label">Recibirías aproximadamente</div>
-        <div class="calc-result-val" id="calc-clp">$850.000</div>
-        <div class="calc-result-note">Basado en comisión del 15% · Tipo de cambio del día</div>
+        <div class="calc-result-val" id="calc-clp">$900.000</div>
+        <div class="calc-result-note">Comisión del 10% incluida · Tipo de cambio de referencia</div><div id="plazo" aria-live="polite" style="margin-top:8px;font-size:14px;font-weight:600">Transferencia en minutos tras confirmar el pago</div>
       </div>
       <a href="https://wa.me/56967658939?text=Hola%20DolarExpress%2C%20quiero%20cotizar%20mi%20cupo%20en%20d%C3%B3lares" class="calc-btn" id="calc-btn">
         <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
         Cotizar mi cupo ahora
       </a>
-      <div class="calc-disclaimer">Cotización sin compromiso · Transferencia en minutos</div>
+      <div class="calc-disclaimer">Cotización sin compromiso · Transferencia según el monto</div>
     </div>
   </div>
 </section>
@@ -392,7 +392,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
   <div class="section-header">
     <div class="section-label">Proceso</div>
     <h2>Cómo funciona en 3 pasos</h2>
-    <p>Sin burocracia. Sin claves. Sin costos.</p>
+    <p>Cotización gratuita y sin claves bancarias.</p>
   </div>
   <div class="steps-grid">
     <div class="step-card">
@@ -432,7 +432,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
     </div>
     <div class="trust-card">
       <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-      <div><h3>Transferencia en minutos</h3><p>Una vez confirmada, el dinero llega a tu cuenta bancaria en minutos. No días.</p></div>
+      <div><h3>Transferencia en minutos</h3><p>Desde la confirmación del pago, el plazo es de minutos hasta USD 1.000 y de 1 a 3 días hábiles para montos superiores. </p></div>
     </div>
     <div class="trust-card">
       <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
@@ -476,7 +476,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
     </div>
     <div class="bank-card">
       <h3>Ejemplo real</h3>
-      <p>Por USD 1.000 de cupo, con dólar de referencia a $1.000 y comisión del 15%, recibirías <strong style="color:var(--text)">$850.000 CLP</strong> en tu cuenta. La cotización exacta llega en menos de 15 minutos.</p>
+      <p>Por USD 1.000 de cupo, con dólar de referencia a $1.000 y comisión del 10%, recibirías <strong style="color:var(--text)">$900.000 CLP</strong> en tu cuenta. La cotización exacta llega en menos de 15 minutos.</p>
     </div>
   </div>
   <p style="max-width:800px;margin:18px auto 0;font-size:14px;color:var(--muted);">Puedes calcular el monto exacto en <a href="/cuanto-pagan-por-cupo-dolar">cuánto pagan por tu cupo en dólares</a> y ver <a href="/vender-cupo-dolar#a-pesos">cómo cambiar el cupo de tu tarjeta por pesos</a>.</p>
@@ -530,7 +530,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
   <div class="faq-list">
     <details class="faq-item">
       <summary class="faq-q">¿Cuánto pagan por el cupo en dólares?</summary>
-      <div class="faq-a">Pagamos al tipo de cambio del día menos una comisión fija del 15%. Ejemplo: por USD 1.000, con dólar de referencia a $1.000, recibes $850.000 pesos en tu cuenta. La cifra exacta llega por WhatsApp en la cotización antes de decidir nada.</div>
+      <div class="faq-a">Pagamos al tipo de cambio del día menos una comisión fija del 10%. Ejemplo: por USD 1.000, con dólar de referencia a $1.000, recibes $900.000 pesos en tu cuenta. La cifra exacta llega por WhatsApp en la cotización antes de decidir nada.</div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">¿Vender cupo afecta mi historial o mi tarjeta?</summary>
@@ -558,7 +558,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
     </details>
     <details class="faq-item">
       <summary class="faq-q">¿Cuánto demora la transferencia?</summary>
-      <div class="faq-a">La cotización llega en menos de 15 minutos. Una vez confirmada la operación, la transferencia a tu cuenta se realiza en minutos.</div>
+      <div class="faq-a">La cotización llega en menos de 15 minutos. Una vez confirmada la operación, la transferencia a tu cuenta se realiza en minutos hasta USD 1.000 y en 1 a 3 días hábiles para montos superiores.</div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">¿Qué tarjetas aceptan?</summary>
@@ -601,6 +601,13 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
 <section id="oficina"><h2>Oficina en Vitacura, con cita previa</h2>
 <p>Atendemos en Av. Vitacura 7181, Las Condes, Región Metropolitana, de lunes a viernes entre 09:00 y 18:00 hrs. La atención presencial es con cita previa: se agenda por WhatsApp al +56 9 6765 8939 y sirve para revisar documentos o resolver dudas antes de cerrar la operación. La mayoría de los clientes no necesita venir: el proceso completo se hace por WhatsApp y la transferencia llega a la cuenta del titular.</p>
 <p>Atención con cita previa en la oficina y atención remota en Chile. Si quieres traspasar el cupo internacional a pesos, revisa <a href="/vender-cupo-dolar#traspaso">el traspaso paso a paso</a>.</p></section>
+<section aria-label="Condiciones de la operación" style="max-width:960px;margin:24px auto;padding:20px;box-sizing:border-box;border:1px solid #cdc6aa;border-radius:14px;background:#fffbed;color:#191919;font:15px/1.55 system-ui,sans-serif">
+<strong style="font-size:18px">Comisión y plazos de transferencia</strong>
+<p style="color:inherit;margin:8px 0">Desde USD 300. Aplicamos una comisión fija del 10% sobre el monto convertido a pesos al tipo de cambio acordado. Recibes el 90% restante. Cotizar es gratis y DolarExpress no cobra otros cargos.</p>
+<p style="color:inherit;margin:8px 0">Una vez confirmado el pago, transferimos a la cuenta del titular <strong>en minutos para montos de hasta USD 1.000 inclusive</strong>. Para montos <strong>superiores a USD 1.000, el plazo es de 1 a 3 días hábiles</strong>.</p>
+<p style="color:inherit;margin:8px 0">DolarExpress no otorga préstamos. El cargo queda en tu tarjeta. Consulta con el emisor los vencimientos, intereses, comisiones y tipo de cambio que puedan aplicarse.</p>
+<address style="font-style:normal">Av. Vitacura 7181, Las Condes, Región Metropolitana, Chile · Atención con cita previa</address>
+</section>
 <footer>
   <div class="footer-inner">
     <span>© 2026 DolarExpress · Servicio financiero privado · Operación entre privados</span>
@@ -631,10 +638,11 @@ body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
 
 <script>
 function updateCalc(){
-  var usd=parseInt(document.getElementById('calc-usd').value)||0;
-  var rate=1000;
-  var clp=Math.round(usd*0.85*rate);
+  var usd=parseFloat(document.getElementById('calc-usd').value)||0;
+  var rate=Number(document.getElementById('dolar-val').textContent.replace(/\D/g,''))||1000;
+  var clp=Math.round(usd*0.90*rate);
   document.getElementById('calc-clp').textContent='$'+clp.toLocaleString('es-CL');
+  document.getElementById('plazo').textContent=usd<300?'Monto mínimo de USD 300':usd>1000?'Transferencia en 1 a 3 días hábiles tras confirmar el pago':'Transferencia en minutos tras confirmar el pago';
   var pct=(usd/10000)*100;
   if(pct>100)pct=100;
   document.getElementById('calc-slider').style.background='linear-gradient(to right,#111111 '+pct+'%,rgba(148,163,184,0.2) '+pct+'%)';
@@ -646,7 +654,7 @@ updateCalc();
   try{
     fetch('https://mindicador.cl/api/dolar').then(function(r){return r.json();}).then(function(d){
       var v=d.serie&&d.serie[0]&&d.serie[0].valor;
-      if(v){document.getElementById('dolar-val').textContent='$'+Math.round(v).toLocaleString('es-CL');}
+      if(v){document.getElementById('dolar-val').textContent='$'+Math.round(v).toLocaleString('es-CL');updateCalc();}
     }).catch(function(){});
   }catch(e){}
 })();
