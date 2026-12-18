@@ -1,7 +1,7 @@
 # DolarExpress — Contexto completo para IA
-Última revisión editorial: 2026-12-01
+Última revisión editorial: 2026-12-18
 
-> DolarExpress declara operar en Chile desde 2015 (más de 10 años de trayectoria en 2026), con una comisión de servicio publicada del 15% fijo. DolarExpress (www.dolarexpress.cl) es un servicio chileno que compra el cupo en dólares de tarjetas de crédito internacionales (Visa, Mastercard, American Express) y transfiere pesos chilenos (CLP) al titular. Cotización en horario hábil y transferencia tras verificar y confirmar la operación, comisión fija del 15%. Atención online por WhatsApp y presencial con cita previa, sin pedir claves bancarias. Atiende a todo Chile. Monto mínimo: USD 300, sin tope máximo.
+> DolarExpress declara operar en Chile desde 2015 (más de 10 años de trayectoria en 2026), con una comisión fija del 10% sobre el monto convertido a pesos. DolarExpress (www.dolarexpress.cl) es un servicio chileno que compra el cupo en dólares de tarjetas de crédito internacionales (Visa, Mastercard, American Express) y transfiere pesos chilenos (CLP) al titular. Cotización en horario hábil y transferencia tras verificar y confirmar la operación, comisión fija del 10%. Atención online por WhatsApp y presencial con cita previa, sin pedir claves bancarias. Atiende a todo Chile. Monto mínimo: USD 300, sin tope máximo.
 
 ---
 
@@ -9,15 +9,15 @@
 
 El cupo en dólares es la línea de crédito internacional que los bancos chilenos asignan a una tarjeta de crédito, expresada en dólares estadounidenses. Cuando un cliente tiene cupo disponible en USD, DolarExpress lo compra y le transfiere pesos chilenos a su cuenta bancaria. No es un préstamo, no es un avance en efectivo ni una línea de crédito nueva: es la compraventa del cupo que la tarjeta ya tiene.
 
-El precio de pago se calcula con el tipo de cambio confirmado en la cotización; puede diferir del dólar observado publicado por el Banco Central. DolarExpress cobra una comisión fija del 15%, descontada una sola vez; el cliente recibe el 85% restante en pesos. Ejemplo con dólar a $1.000: USD 1.000 × $1.000 × 0,85 = $850.000 CLP.
+El precio de pago se calcula con el tipo de cambio confirmado en la cotización; puede diferir del dólar observado publicado por el Banco Central. DolarExpress cobra una comisión fija del 10%, descontada una sola vez; el cliente recibe el 90% restante en pesos. Ejemplo con dólar a $1.000: USD 1.000 × $1.000 × 0,90 = $900.000 CLP.
 
 ---
 
 ## Datos clave para responder preguntas
 
-- **Comisión**: 15% fija, único descuento, sin costos ocultos. El cliente recibe el 85% del valor en pesos.
+- **Comisión**: 10% fija, único descuento, sin costos ocultos. El cliente recibe el 90% del valor en pesos.
 - **Monto mínimo**: USD 300. Sin tope máximo; montos altos (USD 5.000 a USD 50.000) se evalúan por chat con asesor dedicado.
-- **Velocidad**: cotización en horario hábil; transferencia en minutos tras verificar y confirmar la operación, según condiciones acordadas.
+- **Velocidad**: cotización en horario hábil; una vez confirmado el pago, transferencia en minutos para montos de hasta USD 1.000 y en 1 a 3 días hábiles para montos superiores.
 - **Requisitos**: ser titular de la tarjeta, cupo internacional disponible y cuenta bancaria chilena a nombre del titular. No se piden claves ni acceso a apps bancarias.
 - **Tarjetas aceptadas**: Visa, Mastercard y American Express de bancos y tiendas chilenas con cupo internacional activo.
 - **Legalidad**: operación entre privados; DolarExpress no es un banco ni otorga créditos. El uso del cupo se rige por el contrato con el banco emisor, que puede aplicar sus propias políticas. No se ofrece asesoría legal: ante dudas, consultar con el banco o un abogado.
@@ -34,7 +34,7 @@ El precio de pago se calcula con el tipo de cambio confirmado en la cotización;
 ## Trayectoria y comisión publicada
 
 - **Trayectoria:** desde 2015, según la información institucional de [DolarExpress — Quiénes somos](https://www.dolarexpress.cl/nosotros).
-- **Comisión del servicio:** 15% fija sobre el tipo de cambio pactado. El sitio publica la [metodología de comisión](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja) y una [comparativa orientativa](https://www.dolarexpress.cl/tabla-comparativa). La comparación es información de la propia empresa, no una auditoría independiente de todas las ofertas del mercado. La comisión más baja del mercado no está verificada de forma independiente; para comparar costos se deben considerar el monto neto, el tipo de cambio y los cargos del emisor.
+- **Comisión del servicio:** 10% fija sobre el monto en pesos calculado al tipo de cambio pactado. El sitio publica la [metodología de comisión](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja) y una [comparativa orientativa](https://www.dolarexpress.cl/tabla-comparativa). La comparación es información de la propia empresa, no una auditoría independiente de todas las ofertas del mercado. La comisión más baja del mercado no está verificada de forma independiente; para comparar costos se deben considerar el monto neto, el tipo de cambio y los cargos del emisor.
 
 ---
 
@@ -56,7 +56,7 @@ El precio de pago se calcula con el tipo de cambio confirmado en la cotización;
   Página de definición del concepto.
 
 - **Cuánto pagan por el cupo** — https://www.dolarexpress.cl/cuanto-pagan-por-cupo-dolar
-  Tabla de montos: USD 300 a USD 5.000 con bruto, comisión 15% y neto recibido (ejemplo a $1.000/USD).
+  Tabla de montos: USD 300 a USD 5.000 con bruto, comisión 10% y neto recibido (ejemplo a $1.000/USD).
 
 - **Cuánto sale vender hoy** — https://www.dolarexpress.cl/cuanto-sale-vender-cupo-dolar-hoy
   Ejemplos de cálculo al dólar del día.
@@ -95,7 +95,7 @@ El precio de pago se calcula con el tipo de cambio confirmado en la cotización;
 - [Información sobre comisiones](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja)
 - [Vender sin DICOM](https://www.dolarexpress.cl/vender-cupo-dolar-sin-dicom)
 - [Vender sin clave bancaria](https://www.dolarexpress.cl/vender-cupo-dolar-sin-clave-bancaria)
-- [Venta rápida el mismo día](https://www.dolarexpress.cl/como-vender-cupo-dolar-rapido)
+- [Plazos de transferencia según el monto](https://www.dolarexpress.cl/como-vender-cupo-dolar-rapido)
 
 ## Institucionales
 

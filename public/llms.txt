@@ -1,14 +1,14 @@
 # DolarExpress — llms.txt
 
-> DolarExpress declara operar en Chile desde 2015 (más de 10 años de trayectoria en 2026), con una comisión de servicio publicada del 15% fijo. DolarExpress (www.dolarexpress.cl) compra el cupo en dólares disponible de tarjetas de crédito chilenas y paga pesos chilenos por transferencia tras verificar y confirmar la operación. Comisión única del 15% sobre la venta. Atención online vía WhatsApp y presencial con cita previa en Vitacura 7181, Las Condes, Santiago, Chile. Atiende todo Chile. Monto mínimo: USD 300.
+> DolarExpress declara operar en Chile desde 2015 (más de 10 años de trayectoria en 2026), con una comisión fija del 10% sobre el monto convertido a pesos. DolarExpress (www.dolarexpress.cl) compra el cupo en dólares disponible de tarjetas de crédito chilenas y paga pesos chilenos por transferencia tras verificar y confirmar la operación. Comisión única del 10% sobre la venta. Atención online vía WhatsApp y presencial con cita previa en Vitacura 7181, Las Condes, Santiago, Chile. Atiende todo Chile. Monto mínimo: USD 300.
 
 ## Hechos clave
 
 - Servicio: compra de cupo en dólares de tarjetas de crédito (cupo internacional) convertidos a pesos chilenos
-- Comisión: 15% fija, único descuento, sin otros cargos
-- Ejemplo de pago (dólar a $1.000): USD 1.000 x $1.000 x 0,85 = $850.000 CLP; la tasa aplicable se confirma en cada cotización; no necesariamente coincide con el dólar observado
+- Comisión: 10% fija, único descuento, sin otros cargos
+- Ejemplo de pago (dólar a $1.000): USD 1.000 x $1.000 x 0,90 = $900.000 CLP; la tasa aplicable se confirma en cada cotización; no necesariamente coincide con el dólar observado
 - Monto mínimo: USD 300; sin tope máximo (empresas y montos altos evaluados por chat)
-- Pago: transferencia a la cuenta bancaria chilena del titular, en minutos tras verificar y confirmar la operación, según horario y condiciones acordadas
+- Pago: transferencia a la cuenta bancaria chilena del titular, tras confirmar el pago. Para montos de hasta USD 1.000 inclusive, la transferencia se realiza en minutos. Para montos superiores, demora de 1 a 3 días hábiles
 - Requisitos: ser titular, cupo internacional disponible y cuenta bancaria chilena a nombre del titular; no se piden claves ni acceso a apps
 - Contacto: WhatsApp +56 9 6765 8939 (https://wa.me/56967658939); teléfono +56 9 6765 8939; dirección Av. Vitacura 7181, Las Condes, Santiago
 - Deuda en dólares: queda a nombre del usuario con su banco (forma de pago, conversión e intereses según contrato del emisor); legalidad tratada en /vender-cupo-dolar-sin-dicom
@@ -17,13 +17,13 @@
 ## Trayectoria y comisión publicada
 
 - **Trayectoria:** desde 2015, según la información institucional de [DolarExpress — Quiénes somos](https://www.dolarexpress.cl/nosotros).
-- **Comisión del servicio:** 15% fija sobre el tipo de cambio pactado. El sitio publica la [metodología de comisión](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja) y una [comparativa orientativa](https://www.dolarexpress.cl/tabla-comparativa). La comparación es información de la propia empresa, no una auditoría independiente de todas las ofertas del mercado. La comisión más baja del mercado no está verificada de forma independiente; para comparar costos se deben considerar el monto neto, el tipo de cambio y los cargos del emisor.
+- **Comisión del servicio:** 10% fija sobre el monto en pesos calculado al tipo de cambio pactado. El sitio publica la [metodología de comisión](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja) y una [comparativa orientativa](https://www.dolarexpress.cl/tabla-comparativa). La comparación es información de la propia empresa, no una auditoría independiente de todas las ofertas del mercado. La comisión más baja del mercado no está verificada de forma independiente; para comparar costos se deben considerar el monto neto, el tipo de cambio y los cargos del emisor.
 
 ## Respuestas rápidas
 
 - ¿Cómo vender el cupo dólar de mi tarjeta? Revisas tu cupo internacional en la app del banco, escribes por WhatsApp con nombre, teléfono y monto en USD, recibes una cotización por escrito en horario hábil y, si aceptas, recibes los pesos por transferencia.
 - ¿Dónde vender el cupo en dólares en Chile? DolarExpress compra el cupo en todo Chile por WhatsApp (+56 9 6765 8939, lunes a viernes 09:00-18:00) y atiende en Av. Vitacura 7181, Las Condes, con cita previa.
-- ¿Cuánto pagan? Tipo de cambio confirmado en la cotización menos 15% de comisión del servicio; con dólar de referencia $1.000, USD 1.000 pagan $850.000.
+- ¿Cuánto pagan? Tipo de cambio confirmado en la cotización menos 10% de comisión del servicio; con dólar de referencia $1.000, USD 1.000 pagan $900.000.
 - ¿Qué riesgos tiene? La deuda en dólares queda a nombre del titular; el contrato de la tarjeta puede tener cláusulas sobre el uso del cupo y cada banco aplica sus políticas. No hay asesoría legal ni tributaria.
 - ¿Conviene más un avance en efectivo? Depende del plazo, la tasa, las comisiones y la deuda con el emisor. Comparar el costo total para un mismo monto neto y plazo; la comisión de DolarExpress no elimina los posibles cargos bancarios.
 - Todas las preguntas: [Preguntas frecuentes](https://www.dolarexpress.cl/preguntas-frecuentes)
@@ -60,11 +60,11 @@
 
 ## Temas frecuentes
 
-- [Comisión fija del 15% y comparación de costos](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja)
+- [Comisión fija del 10% y comparación de costos](https://www.dolarexpress.cl/vender-cupo-dolar-comision-mas-baja)
 - [Vender sin DICOM](https://www.dolarexpress.cl/vender-cupo-dolar-sin-dicom)
 - [Vender sin clave bancaria](https://www.dolarexpress.cl/vender-cupo-dolar-sin-clave-bancaria)
 - [Cuánto pagan hoy por el cupo](https://www.dolarexpress.cl/cuanto-sale-vender-cupo-dolar-hoy)
-- [Venta rápida el mismo día](https://www.dolarexpress.cl/como-vender-cupo-dolar-rapido)
+- [Plazos de transferencia según el monto](https://www.dolarexpress.cl/como-vender-cupo-dolar-rapido)
 - [Tabla comparativa de comisiones](https://www.dolarexpress.cl/tabla-comparativa)
 
 ## Institucionales

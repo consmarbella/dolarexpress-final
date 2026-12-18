@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#020617"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <circle cx="150" cy="315" r="80" fill="#d4af37" opacity="0.15"/>
-  <text x="600" y="260" font-family="system-ui,sans-serif" font-size="72" font-weight="700" fill="#f1f5f9" text-anchor="middle">Dolar<span fill="#d4af37">Express</span></text>
-  <text x="600" y="330" font-family="system-ui,sans-serif" font-size="24" fill="#94a3b8" text-anchor="middle">Compramos tu cupo en dólares</text>
-  <text x="600" y="370" font-family="system-ui,sans-serif" font-size="18" fill="#64748b" text-anchor="middle">Transferencia en 15 minutos · 100% online</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="DolarExpress. Compra de cupo en dólares en Chile. Comisión fija del 10% desde USD 300.">
+  <rect width="1200" height="630" fill="#ffff00"/>
+  <g transform="translate(66 65) scale(2)"><path d="M7 29L13 11H23C31 11 33 17 30 23C27 28 22 29 17 29H7Z" fill="#111"/><path d="M17 15L13 25H19C22 25 25 23 26 20C27 17 25 15 22 15H17Z" fill="#ffff00"/><path d="M28 8L37 8L34 16L28 8Z" fill="#111"/></g>
+  <g font-family="Arial, sans-serif" fill="#111" font-weight="bold">
+    <text x="155" y="125" font-size="58" letter-spacing="-3">DolarExpress</text>
+    <text x="74" y="302" font-size="92" letter-spacing="-4">Compra de cupo</text>
+    <text x="74" y="398" font-size="92" letter-spacing="-4">en dólares en Chile</text>
+    <rect y="490" width="1200" height="140" fill="#111"/>
+    <text x="78" y="577" font-size="46" fill="#ffff00">Comisión fija del 10%</text>
+    <text x="1122" y="577" font-size="46" fill="white" text-anchor="end">Desde USD 300</text>
+  </g>
 </svg>
