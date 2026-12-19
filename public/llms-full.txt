@@ -65,7 +65,7 @@ El precio de pago se calcula con el tipo de cambio confirmado en la cotización;
   Operaciones de USD 5.000 a USD 50.000 con asesor dedicado.
 
 - **Tabla comparativa** — https://www.dolarexpress.cl/tabla-comparativa
-  Comparación de comisiones y alternativas del mercado.
+  Ejemplo de dos ofertas hipotéticas por USD 1.000 para comparar el monto neto en pesos y el plazo.
 
 ---
 
@@ -100,7 +100,7 @@ El precio de pago se calcula con el tipo de cambio confirmado en la cotización;
 ## Institucionales
 
 - [Preguntas frecuentes](https://www.dolarexpress.cl/preguntas-frecuentes)
-- [Testimonios](https://www.dolarexpress.cl/testimonios)
+- [Opiniones y verificación de una oferta](https://www.dolarexpress.cl/testimonios)
 - [Nosotros](https://www.dolarexpress.cl/nosotros)
 - [Contacto](https://www.dolarexpress.cl/contacto)
 - [Términos](https://www.dolarexpress.cl/terminos)
